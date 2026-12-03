@@ -1,5 +1,5 @@
 STATUS: DOWN
-Checked: 2026-12-02 08:50 UTC
-Total: 158 | Down: 1 | Warnings: 120
+Checked: 2026-12-03 11:17 UTC
+Total: 158 | Down: 1 | Warnings: 118
 Down:
 https://theindustrialedge.blogspot.com
